@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemlata Mulu | Primary &amp; Pre-Primary Educator (Mother Teacher) — Jaipur</title>
+  <meta name="description" content="Official teaching portfolio of Hemlata Mulu, Primary & Pre-Primary Educator (Mother Teacher) in Malviya Nagar, Jaipur. Specializing in Hindi, SST, and NCERT/CBSE-aligned foundational learning for Nursery to Class 5." />
+  <meta name="keywords" content="Hemlata Mulu, Mother Teacher Jaipur, Primary Teacher Jaipur, PRT Hindi SST Jaipur, Pre-Primary Educator Malviya Nagar, CBSE Primary Teacher Portfolio" />
+  <meta name="author" content="Hemlata Mulu" />
+
+  <!-- Open Graph / WhatsApp & LinkedIn Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/" />
+  <meta property="og:title" content="Hemlata Mulu — Primary &amp; Pre-Primary Educator (Mother Teacher)" />
+  <meta property="og:description" content="Patient, structured foundational learning for Nursery to Class 5 in Jaipur. View classroom gallery, NCERT/CBSE worksheets, and teaching resume." />
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/assets/portrait.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hemlata Mulu — Primary &amp; Pre-Primary Educator (Mother Teacher)" />
+  <meta name="twitter:description" content="Primary & Pre-Primary Mother Teacher in Malviya Nagar, Jaipur. Hindi, SST, and structured NCERT/CBSE foundational education." />
+  <meta name="twitter:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/assets/portrait.jpg" />
+
+  <!-- Google Fonts: Lora (Warm Editorial Headings) & Plus Jakarta Sans (Clean Readable Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF8F4',
+            cream: '#F3EFE6',
+            tealDeep: '#1A4652',
+            tealDark: '#12333C',
+            terracotta: '#C46B49',
+            terracottaDark: '#A85637',
+            sageSoft: '#E7EFEA',
+            ink: '#24292B',
+            muted: '#576266'
+          },
+          fontFamily: {
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 8px 30px rgba(26, 70, 82, 0.06)',
+            card: '0 4px 20px rgba(36, 41, 43, 0.05)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-padding-top: 5rem;
+    }
+    body {
+      background-color: #FAF8F4;
+      color: #24292B;
+    }
+    .photo-fallback {
+      display: none;
+    }
+    .photo-missing .photo-fallback {
+      display: flex;
+    }
+    .photo-missing img {
+      display: none;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-terracotta/20 selection:text-tealDeep">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur border-b border-tealDeep/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand / Name -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-full bg-tealDeep text-ivory flex items-center justify-center font-serif font-semibold text-lg shadow-sm group-hover:bg-terracotta transition-colors">
+            HM
+          </div>
+          <div>
+            <p class="font-serif font-semibold text-lg text-tealDeep leading-tight">Hemlata Mulu</p>
+            <p class="text-xs text-muted tracking-wide">Primary &amp; Pre-Primary Educator</p>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-muted">
+          <a href="#about" class="hover:text-tealDeep transition-colors">Philosophy</a>
+          <a href="#responsibilities" class="hover:text-tealDeep transition-colors">Mother Teacher</a>
+          <a href="#gallery" class="hover:text-tealDeep transition-colors">Classroom Gallery</a>
+          <a href="#worksheets" class="hover:text-tealDeep transition-colors">Worksheets</a>
+          <a href="#contact" class="px-4 py-2.5 rounded-lg bg-tealDeep text-ivory hover:bg-tealDark transition-colors">
+            Contact
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-tealDeep hover:bg-cream focus:outline-none"
+        >
+          <i class="fa-solid fa-bars text-xl" id="mobile-menu-icon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-ivory border-b border-tealDeep/10 px-4 pt-2 pb-5 space-y-2">
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-cream">Teaching Philosophy</a>
+      <a href="#responsibilities" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-cream">Mother Teacher Role</a>
+      <a href="#gallery" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-cream">Classroom &amp; PTM Gallery</a>
+      <a href="#worksheets" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-cream">Worksheets &amp; Activities</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold bg-tealDeep text-ivory text-center mt-2">Connect / Enquire</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO SECTION -->
+    <section class="relative py-12 sm:py-16 lg:py-24 overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left: Core Value Proposition -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sageSoft text-tealDeep text-xs sm:text-sm font-semibold tracking-wide">
+              <i class="fa-solid fa-location-dot text-terracotta"></i>
+              <span>Malviya Nagar, Jaipur &bull; CBSE / English-Medium Primary Wing</span>
+            </div>
+
+            <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-tealDeep leading-tight">
+              Patient, structured foundational learning for <span class="text-terracotta">Primary &amp; Pre-Primary</span> children.
+            </h1>
+
+            <p class="text-base sm:text-lg text-muted leading-relaxed max-w-2xl">
+              I am <strong>Hemlata Mulu</strong>, a dedicated Mother Teacher in Jaipur currently teaching Class 3, with classroom experience across Class 2 and instructional design from Nursery to Class 5. I blend emotional warmth for quiet learners with disciplined NCERT/CBSE-aligned habits in Hindi, Social Studies (SST), and core primary subjects.
+            </p>
+
+            <!-- Dual-Audience CTAs -->
+            <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+              <a
+                href="assets/Hemlata_Mulu_Resume.pdf"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-tealDeep text-ivory font-semibold text-sm sm:text-base shadow-soft hover:bg-tealDark transition-colors"
+              >
+                <i class="fa-solid fa-file-pdf"></i>
+                <span>Download Teacher Resume</span>
+              </a>
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-white text-tealDeep border border-tealDeep/20 font-semibold text-sm sm:text-base hover:border-terracotta hover:text-terracotta transition-colors"
+              >
+                <i class="fa-regular fa-envelope"></i>
+                <span>School Hiring / Tuition Enquiry</span>
+              </a>
+            </div>
+
+            <!-- Scannable Quick Facts -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-6 border-t border-tealDeep/10">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-muted font-semibold">Current Grade</p>
+                <p class="font-serif text-base sm:text-lg font-semibold text-tealDeep mt-0.5">Class 3 Mother Teacher</p>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-muted font-semibold">Core Subjects</p>
+                <p class="font-serif text-base sm:text-lg font-semibold text-tealDeep mt-0.5">Hindi, SST &amp; Primary</p>
+              </div>
+              <div class="col-span-2 sm:col-span-1">
+                <p class="text-xs uppercase tracking-wider text-muted font-semibold">Academics</p>
+                <p class="font-serif text-base sm:text-lg font-semibold text-tealDeep mt-0.5">B.A. &bull; M.A. (VMOU)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Portrait Slot -->
+          <div class="lg:col-span-5">
+            <div class="relative max-w-md mx-auto">
+              <!-- Subtle decorative frame -->
+              <div class="hidden sm:block absolute -inset-3 rounded-3xl bg-cream border border-tealDeep/10 -z-10"></div>
+
+              <div class="rounded-2xl overflow-hidden bg-cream border border-tealDeep/10 shadow-soft aspect-square relative">
+                <img
+                  src="assets/portrait.jpg"
+                  alt="Hemlata Mulu — Primary and Pre-Primary Educator in Jaipur"
+                  class="w-full h-full object-cover object-top"
+                  onerror="this.parentElement.classList.add('photo-missing')"
+                />
+                <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center bg-cream text-tealDeep">
+                  <i class="fa-solid fa-user-tie text-4xl text-terracotta/70 mb-3"></i>
+                  <p class="font-serif font-semibold text-base">Educator Portrait</p>
+                  <p class="text-xs text-muted mt-1">Place photo at <code class="px-1.5 py-0.5 bg-white rounded">assets/portrait.jpg</code></p>
+                </div>
+              </div>
+
+              <!-- Grounded Floating Credential Badge (Non-overlapping on mobile) -->
+              <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:-left-5 bg-white rounded-xl p-4 shadow-card border border-tealDeep/10 flex items-center gap-3.5 max-w-xs">
+                <div class="w-10 h-10 rounded-lg bg-terracotta/10 text-terracotta flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-chalkboard-user text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-tealDeep">Nursery to Class 5</p>
+                  <p class="text-xs text-muted">NCERT/CBSE worksheets &amp; daily routines</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & TEACHING PHILOSOPHY -->
+    <section id="about" class="py-16 sm:py-20 bg-white border-y border-tealDeep/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <div class="lg:col-span-5 space-y-4">
+            <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Teaching Philosophy &amp; Background</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-tealDeep leading-snug">
+              Where emotional comfort meets disciplined academic habits.
+            </h2>
+            <p class="text-muted leading-relaxed">
+              In the primary years, a child's confidence in reading, writing, and speaking shapes every grade that follows. My classroom balances gentle encouragement—especially for quiet or hesitant learners—with clear daily structure, neat notebook habits, and steady NCERT/CBSE progression.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Card 1 -->
+            <div class="p-6 rounded-2xl bg-ivory border border-tealDeep/10 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-tealDeep/10 text-tealDeep flex items-center justify-center">
+                <i class="fa-solid fa-heart text-base"></i>
+              </div>
+              <h3 class="font-serif font-semibold text-lg text-tealDeep">Support for Quiet Learners</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Patient, one-on-one attention that helps shy students read aloud, ask questions without hesitation, and participate comfortably in group activities.
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="p-6 rounded-2xl bg-ivory border border-tealDeep/10 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center">
+                <i class="fa-solid fa-book-open text-base"></i>
+              </div>
+              <h3 class="font-serif font-semibold text-lg text-tealDeep">Strong Language &amp; SST Roots</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Focused mastery in <strong>Hindi</strong> (matra accuracy, neat handwriting, comprehension) and <strong>Social Studies</strong> alongside foundational English, Maths, and EVS.
+              </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="p-6 rounded-2xl bg-ivory border border-tealDeep/10 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-tealDeep/10 text-tealDeep flex items-center justify-center">
+                <i class="fa-solid fa-cubes text-base"></i>
+              </div>
+              <h3 class="font-serif font-semibold text-lg text-tealDeep">Everyday Indian Contexts</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Hands-on activities using familiar household and Indian rupee contexts so young learners grasp early numeracy and concepts naturally.
+              </p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="p-6 rounded-2xl bg-ivory border border-tealDeep/10 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center">
+                <i class="fa-solid fa-graduation-cap text-base"></i>
+              </div>
+              <h3 class="font-serif font-semibold text-lg text-tealDeep">Academic Credentials</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Arts graduate currently pursuing a <strong>Master of Arts (M.A.)</strong> from Vardhaman Mahaveer Open University (VMOU), Kota, with ongoing primary curriculum practice.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MOTHER TEACHER RESPONSIBILITIES (PRINCIPAL & PARENT TRUST) -->
+    <section id="responsibilities" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Classroom Stewardship</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-tealDeep mt-2">
+            Mother Teacher Responsibilities &amp; Daily Standards
+          </h2>
+          <p class="text-muted mt-3 leading-relaxed">
+            Dependable classroom management and clear communication that school coordinators can count on and parents appreciate every day.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Pillar 1 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-tealDeep/10 shadow-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-tealDeep bg-sageSoft px-3 py-1 rounded-full">
+                01 &bull; Daily Classroom Routine
+              </span>
+              <h3 class="font-serif text-xl font-semibold text-tealDeep mt-4">Structured &amp; Calm Environment</h3>
+              <ul class="mt-4 space-y-2.5 text-sm text-muted">
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-terracotta mt-1 text-xs"></i>
+                  <span>Morning attendance, prayer, and settled transition routines for Class 2 &amp; Class 3 learners.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-terracotta mt-1 text-xs"></i>
+                  <span>Consistent notebook checking with clear, encouraging written feedback and handwriting guidance.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-terracotta mt-1 text-xs"></i>
+                  <span>Clean almanac/school diary entries so daily homework and circulars are never missed.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-tealDeep/10 shadow-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-tealDeep bg-sageSoft px-3 py-1 rounded-full">
+                02 &bull; Academic Documentation
+              </span>
+              <h3 class="font-serif text-xl font-semibold text-tealDeep mt-4">NCERT / CBSE Lesson Readiness</h3>
+              <ul class="mt-4 space-y-2.5 text-sm text-muted">
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-terracotta mt-1 text-xs"></i>
+                  <span>Custom chapter-wise worksheets, graded unit test papers, and accurate answer keys.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-terracotta mt-1 text-xs"></i>
+                  <span>Structured holiday homework packs tailored for Nursery, LKG, and Primary classes.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-terracotta mt-1 text-xs"></i>
+                  <span>Timely syllabus pacing, assessment record-keeping, and remedial revision sheets.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-tealDeep/10 shadow-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-tealDeep bg-sageSoft px-3 py-1 rounded-full">
+                03 &bull; Parent Partnership
+              </span>
+              <h3 class="font-serif text-xl font-semibold text-tealDeep mt-4">Transparent PTM Communication</h3>
+              <ul class="mt-4 space-y-2.5 text-sm text-muted">
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-terracotta mt-1 text-xs"></i>
+                  <span>Constructive Parent-Teacher Meetings focusing on both academic progress and social comfort.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-terracotta mt-1 text-xs"></i>
+                  <span>Practical home-practice suggestions for reading fluency, Hindi matras, and basic arithmetic.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-terracotta mt-1 text-xs"></i>
+                  <span>Active coordination during school celebrations, activity days, and annual functions.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASSROOM & PTM PHOTO GALLERY -->
+    <section id="gallery" class="py-16 sm:py-20 bg-cream/70 border-y border-tealDeep/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Classroom Presence</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-tealDeep mt-2">
+              Classroom &amp; PTM Photo Gallery
+            </h2>
+            <p class="text-muted mt-2">
+              Glimpses of everyday classroom engagement, hands-on student activities, and parent-teacher interactions. Click any photo to view full size.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <!-- Photo 1: classroom-1.jpg -->
+          <figure class="group bg-white rounded-2xl overflow-hidden border border-tealDeep/10 shadow-card">
+            <button
+              type="button"
+              class="gallery-trigger block w-full text-left focus:outline-none"
+              data-src="assets/classroom-1.jpg"
+              data-title="Interactive Primary Classroom Session"
+              data-caption="Guiding primary students through structured daily reading, board work, and notebook practice."
+            >
+              <div class="aspect-[4/3] bg-cream overflow-hidden relative">
+                <img
+                  src="assets/classroom-1.jpg"
+                  alt="Interactive Primary Classroom Session"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.parentElement.classList.add('photo-missing')"
+                />
+                <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center text-tealDeep">
+                  <i class="fa-regular fa-image text-3xl text-terracotta/70 mb-2"></i>
+                  <p class="font-serif font-semibold text-sm">Classroom Session Photo</p>
+                  <p class="text-xs text-muted mt-1">Upload <code class="px-1.5 py-0.5 bg-white rounded">assets/classroom-1.jpg</code></p>
+                </div>
+                <span class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-white/90 text-tealDeep flex items-center justify-center shadow-sm opacity-90 group-hover:bg-tealDeep group-hover:text-ivory transition-colors">
+                  <i class="fa-solid fa-expand text-xs"></i>
+                </span>
+              </div>
+            </button>
+            <figcaption class="p-5">
+              <h3 class="font-serif font-semibold text-base text-tealDeep">Interactive Primary Classroom Session</h3>
+              <p class="text-sm text-muted mt-1">Guiding students through daily reading, board explanations, and neat notebook practice.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 2: classroom-2.jpg -->
+          <figure class="group bg-white rounded-2xl overflow-hidden border border-tealDeep/10 shadow-card">
+            <button
+              type="button"
+              class="gallery-trigger block w-full text-left focus:outline-none"
+              data-src="assets/classroom-2.jpg"
+              data-title="Focused Writing & Individual Attention"
+              data-caption="Supporting quiet and developing learners one-on-one during classwork and language exercises."
+            >
+              <div class="aspect-[4/3] bg-cream overflow-hidden relative">
+                <img
+                  src="assets/classroom-2.jpg"
+                  alt="Focused Writing and Individual Student Attention"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.parentElement.classList.add('photo-missing')"
+                />
+                <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center text-tealDeep">
+                  <i class="fa-regular fa-image text-3xl text-terracotta/70 mb-2"></i>
+                  <p class="font-serif font-semibold text-sm">Student Engagement Photo</p>
+                  <p class="text-xs text-muted mt-1">Upload <code class="px-1.5 py-0.5 bg-white rounded">assets/classroom-2.jpg</code></p>
+                </div>
+                <span class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-white/90 text-tealDeep flex items-center justify-center shadow-sm opacity-90 group-hover:bg-tealDeep group-hover:text-ivory transition-colors">
+                  <i class="fa-solid fa-expand text-xs"></i>
+                </span>
+              </div>
+            </button>
+            <figcaption class="p-5">
+              <h3 class="font-serif font-semibold text-base text-tealDeep">Focused Writing &amp; Individual Attention</h3>
+              <p class="text-sm text-muted mt-1">Providing patient, one-on-one guidance during Hindi, SST, and foundational classwork.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 3: ptm-moment.jpg -->
+          <figure class="group bg-white rounded-2xl overflow-hidden border border-tealDeep/10 shadow-card">
+            <button
+              type="button"
+              class="gallery-trigger block w-full text-left focus:outline-none"
+              data-src="assets/ptm-moment.jpg"
+              data-title="Parent-Teacher Meeting (PTM) Dialogue"
+              data-caption="Sharing balanced academic feedback, notebook progress, and practical home-study tips with parents."
+            >
+              <div class="aspect-[4/3] bg-cream overflow-hidden relative">
+                <img
+                  src="assets/ptm-moment.jpg"
+                  alt="Parent-Teacher Meeting interaction with parents"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.parentElement.classList.add('photo-missing')"
+                />
+                <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center text-tealDeep">
+                  <i class="fa-solid fa-users text-3xl text-terracotta/70 mb-2"></i>
+                  <p class="font-serif font-semibold text-sm">PTM Interaction Photo</p>
+                  <p class="text-xs text-muted mt-1">Upload <code class="px-1.5 py-0.5 bg-white rounded">assets/ptm-moment.jpg</code></p>
+                </div>
+                <span class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-white/90 text-tealDeep flex items-center justify-center shadow-sm opacity-90 group-hover:bg-tealDeep group-hover:text-ivory transition-colors">
+                  <i class="fa-solid fa-expand text-xs"></i>
+                </span>
+              </div>
+            </button>
+            <figcaption class="p-5">
+              <h3 class="font-serif font-semibold text-base text-tealDeep">Parent-Teacher Meeting (PTM) Dialogue</h3>
+              <p class="text-sm text-muted mt-1">Discussing notebook progress, reading habits, and personalized next steps with parents.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 4: activity-1.jpg -->
+          <figure class="group bg-white rounded-2xl overflow-hidden border border-tealDeep/10 shadow-card">
+            <button
+              type="button"
+              class="gallery-trigger block w-full text-left focus:outline-none"
+              data-src="assets/activity-1.jpg"
+              data-title="Hands-On Activity & School Celebration"
+              data-caption="Encouraging joyful participation through craft, group learning, and foundational classroom activities."
+            >
+              <div class="aspect-[4/3] bg-cream overflow-hidden relative">
+                <img
+                  src="assets/activity-1.jpg"
+                  alt="Hands-on classroom activity and student participation"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.parentElement.classList.add('photo-missing')"
+                />
+                <div class="photo-fallback w-full h-full flex-col items-center justify-center p-6 text-center text-tealDeep">
+                  <i class="fa-solid fa-shapes text-3xl text-terracotta/70 mb-2"></i>
+                  <p class="font-serif font-semibold text-sm">Activity &amp; Event Photo</p>
+                  <p class="text-xs text-muted mt-1">Upload <code class="px-1.5 py-0.5 bg-white rounded">assets/activity-1.jpg</code></p>
+                </div>
+                <span class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-white/90 text-tealDeep flex items-center justify-center shadow-sm opacity-90 group-hover:bg-tealDeep group-hover:text-ivory transition-colors">
+                  <i class="fa-solid fa-expand text-xs"></i>
+                </span>
+              </div>
+            </button>
+            <figcaption class="p-5">
+              <h3 class="font-serif font-semibold text-base text-tealDeep">Hands-On Activity &amp; School Events</h3>
+              <p class="text-sm text-muted mt-1">Building confidence and joy through structured group activities and classroom displays.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROOF OF WORK: WORKSHEETS & LEARNING MODULES -->
+    <section id="worksheets" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Instructional Design</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-tealDeep mt-2">
+            Sample Worksheets, Unit Tests &amp; Activity Modules
+          </h2>
+          <p class="text-muted mt-3 leading-relaxed">
+            Ready-to-print, NCERT/CBSE-aligned teaching resources designed for clarity, age-appropriate spacing, and steady concept retention from Nursery through Class 5.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Sample 1 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-tealDeep/10 shadow-card flex flex-col justify-between gap-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-terracotta/10 text-terracotta">Nursery &amp; LKG &bull; Hindi</span>
+                <span class="text-xs text-muted font-medium">25 Marks &bull; Printable</span>
+              </div>
+              <h3 class="font-serif text-xl font-semibold text-tealDeep mt-3.5">
+                Foundational Hindi Unit Test &amp; Letter Recognition
+              </h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Age-appropriate assessment covering Swar (अ–अः), Vyanjan sequencing, letter-to-word matching, odd-letter identification, and simple two-letter words (फल, घर, नल, बस) with clean writing lines.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-tealDeep/10 flex items-center justify-between text-sm">
+              <span class="text-muted"><i class="fa-regular fa-file-lines mr-1.5 text-tealDeep"></i>Includes Name &amp; Date header</span>
+              <a href="assets/sample-lkg-hindi-test.pdf" target="_blank" rel="noopener" class="font-semibold text-tealDeep hover:text-terracotta transition-colors">
+                View PDF <i class="fa-solid fa-arrow-right text-xs ml-1"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Sample 2 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-tealDeep/10 shadow-card flex flex-col justify-between gap-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-sageSoft text-tealDeep">Class 2 &amp; Class 3 &bull; Hindi &amp; SST</span>
+                <span class="text-xs text-muted font-medium">NCERT / CBSE Aligned</span>
+              </div>
+              <h3 class="font-serif text-xl font-semibold text-tealDeep mt-3.5">
+                Hindi Comprehension &amp; Primary SST Practice Sheets
+              </h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Chapter-wise practice sheets focusing on matra accuracy, sentence formation, neighborhood/community topics, and short-answer writing habits tailored for primary learners.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-tealDeep/10 flex items-center justify-between text-sm">
+              <span class="text-muted"><i class="fa-regular fa-circle-check mr-1.5 text-tealDeep"></i>Structured revision format</span>
+              <a href="assets/sample-class3-hindi-sst.pdf" target="_blank" rel="noopener" class="font-semibold text-tealDeep hover:text-terracotta transition-colors">
+                View PDF <i class="fa-solid fa-arrow-right text-xs ml-1"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Sample 3 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-tealDeep/10 shadow-card flex flex-col justify-between gap-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-terracotta/10 text-terracotta">Class 5 &bull; Mathematics</span>
+                <span class="text-xs text-muted font-medium">With Answer Key</span>
+              </div>
+              <h3 class="font-serif text-xl font-semibold text-tealDeep mt-3.5">
+                Everyday Indian Contexts: Money &amp; Numeracy MCQs
+              </h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Graded MCQ practice sheets and hands-on household activities using Indian rupees, bill calculations, and place-value checks designed to prevent common calculation slips.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-tealDeep/10 flex items-center justify-between text-sm">
+              <span class="text-muted"><i class="fa-solid fa-key mr-1.5 text-tealDeep"></i>Teacher Answer Key included</span>
+              <a href="assets/sample-class5-maths-mcq.pdf" target="_blank" rel="noopener" class="font-semibold text-tealDeep hover:text-terracotta transition-colors">
+                View PDF <i class="fa-solid fa-arrow-right text-xs ml-1"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Sample 4 -->
+          <div class="bg-white rounded-2xl p-6 sm:p-7 border border-tealDeep/10 shadow-card flex flex-col justify-between gap-5">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-sageSoft text-tealDeep">Primary Wing &bull; Holiday Pack</span>
+                <span class="text-xs text-muted font-medium">Activity-Based</span>
+              </div>
+              <h3 class="font-serif text-xl font-semibold text-tealDeep mt-3.5">
+                Structured Holiday Homework &amp; Reading Trackers
+              </h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Balanced vacation sheets combining short daily handwriting practice, family-guided observation tasks, and simple reading logs that keep children engaged without overwhelming parents.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-tealDeep/10 flex items-center justify-between text-sm">
+              <span class="text-muted"><i class="fa-solid fa-calendar-check mr-1.5 text-tealDeep"></i>Parent-friendly daily checklist</span>
+              <a href="assets/sample-holiday-homework.pdf" target="_blank" rel="noopener" class="font-semibold text-tealDeep hover:text-terracotta transition-colors">
+                View PDF <i class="fa-solid fa-arrow-right text-xs ml-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVAILABILITY & CONTACT SECTION -->
+    <section id="contact" class="py-16 sm:py-20 bg-tealDeep text-ivory">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left: Dual Availability Details -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Get in Touch</p>
+              <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ivory mt-2">
+                Available for School Roles &amp; Primary Tuition in Jaipur
+              </h2>
+              <p class="text-ivory/80 mt-3 leading-relaxed text-sm sm:text-base">
+                Whether you are a School Principal or Primary Coordinator reviewing candidates, or a Parent seeking patient foundational guidance for your child, I would be glad to connect.
+              </p>
+            </div>
+
+            <div class="space-y-4 pt-2">
+              <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+                <p class="text-sm font-semibold text-ivory flex items-center gap-2">
+                  <i class="fa-solid fa-school text-terracotta"></i>
+                  <span>For CBSE / English-Medium Schools</span>
+                </p>
+                <p class="text-xs sm:text-sm text-ivory/75 mt-1 leading-relaxed">
+                  Open to <strong>Mother Teacher, PRT, and Hindi / SST Teacher</strong> roles across Jaipur. Demo classes and complete academic documentation available on request.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+                <p class="text-sm font-semibold text-ivory flex items-center gap-2">
+                  <i class="fa-solid fa-house-user text-terracotta"></i>
+                  <span>For Parents (Malviya Nagar, Jaipur)</span>
+                </p>
+                <p class="text-xs sm:text-sm text-ivory/75 mt-1 leading-relaxed">
+                  Structured foundational tuition for Pre-Primary and Primary students (Nursery–Class 5) focusing on reading, neat writing, Hindi, SST, and daily school homework discipline.
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-2 space-y-2.5 text-sm text-ivory/85">
+              <p class="flex items-center gap-3">
+                <i class="fa-solid fa-location-dot text-terracotta w-4"></i>
+                <span>Malviya Nagar, Jaipur, Rajasthan</span>
+              </p>
+              <p class="flex items-center gap-3">
+                <i class="fa-solid fa-file-pdf text-terracotta w-4"></i>
+                <a href="assets/Hemlata_Mulu_Resume.pdf" target="_blank" rel="noopener" class="underline decoration-ivory/40 hover:decoration-ivory">
+                  Download Printable Resume (PDF)
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Web3Forms Contact Form (Strict Clean Standard) -->
+          <div class="lg:col-span-7">
+            <div class="bg-ivory text-ink rounded-2xl p-6 sm:p-8 shadow-soft">
+              <h3 class="font-serif text-xl font-semibold text-tealDeep">Send a Message</h3>
+              <p class="text-sm text-muted mt-1">
+                Please mention whether you are reaching out regarding a school position or primary tuition.
+              </p>
+
+              <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="mt-6 space-y-4">
+                <!-- Replace YOUR_WEB3FORMS_ACCESS_KEY with your actual Web3Forms key -->
+                <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+
+                <div>
+                  <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-tealDeep mb-1.5">
+                    Your Name
+                  </label>
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    required
+                    placeholder="e.g., Principal / Coordinator Name or Parent Name"
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-tealDeep/15 text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-tealDeep focus:ring-2 focus:ring-tealDeep/15"
+                  />
+                </div>
+
+                <div>
+                  <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-tealDeep mb-1.5">
+                    Email Address
+                  </label>
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="you@school.edu.in or name@gmail.com"
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-tealDeep/15 text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-tealDeep focus:ring-2 focus:ring-tealDeep/15"
+                  />
+                </div>
+
+                <div>
+                  <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-tealDeep mb-1.5">
+                    Message
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Share role details, interview schedule, or your child's class and learning needs..."
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-tealDeep/15 text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-tealDeep focus:ring-2 focus:ring-tealDeep/15 resize-y"
+                  ></textarea>
+                </div>
+
+                <button
+                  id="submit-btn"
+                  type="submit"
+                  class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-terracotta text-white font-semibold text-sm sm:text-base hover:bg-terracottaDark transition-colors focus:outline-none focus:ring-2 focus:ring-terracotta/40"
+                >
+                  <i class="fa-regular fa-paper-plane"></i>
+                  <span>Send Message</span>
+                </button>
+
+                <div id="form-status" class="hidden text-sm rounded-xl p-3.5 font-medium" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-tealDark text-ivory/75 py-8 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <p>&copy; <span id="year"></span> Hemlata Mulu. Primary &amp; Pre-Primary Educator, Jaipur.</p>
+      <div class="flex items-center gap-5">
+        <a href="#about" class="hover:text-ivory transition-colors">Philosophy</a>
+        <a href="#gallery" class="hover:text-ivory transition-colors">Gallery</a>
+        <a href="#worksheets" class="hover:text-ivory transition-colors">Worksheets</a>
+        <a href="#contact" class="hover:text-ivory transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR PHOTO GALLERY -->
+  <div
+    id="lightbox"
+    class="fixed inset-0 z-50 hidden bg-ink/90 backdrop-blur-sm items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+  >
+    <div class="relative max-w-4xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl">
+      <button
+        id="lightbox-close"
+        type="button"
+        aria-label="Close photo preview"
+        class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-ink/70 text-white hover:bg-terracotta flex items-center justify-center transition-colors"
+      >
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+      <div class="bg-cream max-h-[72vh] flex items-center justify-center overflow-hidden">
+        <img id="lightbox-img" src="" alt="" class="max-h-[72vh] w-auto object-contain" />
+      </div>
+      <div class="p-5 sm:p-6 bg-white">
+        <h3 id="lightbox-title" class="font-serif font-semibold text-lg text-tealDeep"></h3>
+        <p id="lightbox-caption" class="text-sm text-muted mt-1"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE SCRIPTS -->
+  <script>
+    // Current Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+      mobileMenuIcon.className = isOpen ? 'fa-solid fa-bars text-xl' : 'fa-solid fa-xmark text-xl';
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuIcon.className = 'fa-solid fa-bars text-xl';
+      });
+    });
+
+    // Photo Gallery Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.gallery-trigger').forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const container = trigger.querySelector('.aspect-\\[4\\/3\\]');
+        if (container && container.classList.contains('photo-missing')) {
+          return;
+        }
+        lightboxImg.src = trigger.dataset.src;
+        lightboxImg.alt = trigger.dataset.title;
+        lightboxTitle.textContent = trigger.dataset.title;
+        lightboxCaption.textContent = trigger.dataset.caption;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+        closeLightbox();
+      }
+    });
+
+    // Web3Forms Clean Submission (strictly access_key, name, email, message)
+    const contactForm = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const formStatus = document.getElementById('form-status');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const originalBtnHtml = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>Sending...</span>';
+
+      formStatus.className = 'hidden';
+      formStatus.textContent = '';
+
+      try {
+        const formData = new FormData(contactForm);
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData
+        });
+        const result = await response.json();
+
+        if (result.success) {
+          formStatus.textContent = 'Thank you for reaching out. Your message has been sent and I will respond shortly.';
+          formStatus.className = 'block text-sm rounded-xl p-3.5 font-medium bg-sageSoft text-tealDeep border border-tealDeep/15';
+          contactForm.reset();
+        } else {
+          formStatus.textContent = result.message || 'Unable to send message right now. Please try again in a moment.';
+          formStatus.className = 'block text-sm rounded-xl p-3.5 font-medium bg-red-50 text-red-700 border border-red-200';
+        }
+      } catch (err) {
+        formStatus.textContent = 'Network error while sending your message. Please check your connection and try again.';
+        formStatus.className = 'block text-sm rounded-xl p-3.5 font-medium bg-red-50 text-red-700 border border-red-200';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHtml;
+      }
+    });
+  </script>
+</body>
+</html>
